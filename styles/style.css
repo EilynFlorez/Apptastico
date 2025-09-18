@@ -1,8 +1,395 @@
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap'); 
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
 * {
     font-family: "open sans";
     padding: 0px;
     margin: 0px;
     box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style-type: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Estilos cabecera */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 10%;
+    width: 100%;
+    min-height: 20vh;
+    background-color: rgb(75, 90, 101);
+}
+
+.content-logo {
+    display: flex;
+    align-items: center;
+    min-height: 20vh;
+}
+
+.content-logo img {
+    height: 52px;
+}
+
+nav {
+    width: 70%;
+}
+
+.menu {
+    display: flex;
+    justify-content: end;
+    gap: 6%;
+}
+
+.menu-link a {
+    color: rgb(253, 253, 253);
+    font-size: 1.2rem;
+}
+
+.active {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    border-top: 2px solid rgb(43, 50, 56);
+    border-bottom: 2px solid rgb(99, 112, 122);
+    padding: 3px 20px;
+    border-radius: 15px;
+    background: linear-gradient(180deg, rgb(47, 55, 62), rgb(69, 81, 90));
+}
+
+.active a {
+    color: rgb(253, 253, 253);
+    font-size: 1.1rem;
+}
+
+/* Estilos sección 1 */
+.seccion-1 {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding-right: 10%;
+    padding-left: 10%;
+    min-height: 80vh;
+    background-color: rgb(75, 90, 101);
+}
+
+.sec1-cont-img {
+    display: flex;
+    align-items: end;
+}
+
+.sec1-cont-img img {
+    height: 95%;
+}
+
+.sec1-cont-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 80vh;
+    width: 48%;
+    gap: 50px;
+}
+
+.sec1-text {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+}
+
+.sec1-text h1 {
+    color: rgb(255, 255, 255);
+    font-size: 3.6rem;
+}
+
+.sec1-text h6 {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: rgb(209, 210, 211);
+}
+
+.sec1-text p {
+    font-size: 1.2rem;
+    color: #9f9f9f;
+}
+
+.sec1-cont-boton {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+}
+
+.sec1-cont-boton p {
+    color: rgb(255, 255, 255);
+    font-size: 1.2rem;
+}
+
+.boton-1 {
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 14px 45px;
+    border-radius: 30px;
+    border: 1px solid rgb(40, 105, 150);
+    background: linear-gradient(180deg, rgb(67, 158, 213), rgb(55, 138, 205));
+    box-shadow: 1px 10px 8px rgba(63, 76, 85, 0.9);
+}
+
+.boton-2 {
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    padding: 2px;
+    background-color: transparent;
+    gap: 15px;
+    border: none;
+    border-bottom: 2px solid rgb(255, 255, 255);
+}
+
+.boton-2 img {
+    height: 18px;
+}
+
+/* Estilos de la sección 2 */
+.seccion-2 {
+    display: flex;
+    width: 100%;
+    min-height: 12vh;
+    padding: 1.5% 6%;
+    justify-content: space-around;
+    background: linear-gradient(180deg, rgb(238, 238, 238), rgb(229, 229, 229));
+    border-bottom: 2px solid rgb(212, 212, 212);
+}
+
+.seccion-2 img {
+    height: 50px;
+}
+
+/* Estilos sección 3 */
+.seccion-3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, rgb(242, 242, 242), rgb(255, 255, 255));
+    width: 100%;
+    min-height: 85vh;
+    gap: 2%;
+}
+
+.sec3-article {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 40px;
+}
+
+.sec3-arti-text {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.sec3-arti-text h2 {
+    color: rgb(84, 98, 109);
+    font-weight: 500;
+}
+
+.sec3-arti-text p {
+    color: rgb(169, 169, 169);
+}
+
+.boton-3 {
+    background: linear-gradient(180deg, rgb(102, 168, 215), rgb(76, 142, 202));
+    border: 1px solid rgb(71, 131, 180);
+    padding: 10px 25px;
+    border-radius: 5px;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+/* Estilos de la sección 4 */
+.seccion-4 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 40vh;
+    padding: 0% 10%;
+    gap: 30px;
+}
+
+.sec4-tit {
+    display: flex;
+    gap: 1%;
+    width: 100%;
+}
+
+.sec4-tit img {
+    width: 30px;
+}
+
+.sec4-tit h2 {
+    color: rgb(77, 92, 103);
+    font-weight: 500;
+}
+
+.sec4-cont-img {
+    width: 100%;
+    display: flex;
+    gap: 3%;
+}
+
+.sec4-img {
+    width: 255%;
+    padding: 4px;
+    border: 1px solid rgb(183, 183, 183);
+    box-shadow: 1px 1px 4px 1px rgba(63, 76, 85, 0.5);
+}
+
+.sec4-img img {
+    width: 100%;
+}
+
+/* Contenedor secciones 5 y 6 */
+.contenedor-sec {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 70vh;
+    padding: 5% 10%;
+    gap: 11%;
+}
+
+.titulo-sec-5-6 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 1.5%;
+}
+
+.titulo-sec-5-6 h2 {
+    color: rgb(93, 93, 93);
+    font-weight: 500;
+}
+
+.titulo-sec-5-6 img {
+    height: 25px;
+}
+
+/* Estilos sección 5 */
+.seccion-5 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 50%;
+}
+
+.seccion-5 a {
+    color: rgb(0, 172, 237);
+}
+
+.sec5-article {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.sec5-art-img {
+    padding: 5px;
+    border: 1px solid rgb(183, 183, 183);
+    box-shadow: 1px 1px 4px 1px rgba(63, 76, 85, 0.5);
+}
+
+.sec5-art-img img {
+    height: 100%;
+}
+
+.sec5-art-text {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sec5-art-text h3 {
+    font-weight: 600;
+    color: rgb(93, 93, 93);
+}
+
+.sec5-art-text p {
+    color: rgb(128, 128, 128);
+    line-height: 2;
+}
+
+.fecha {
+    font-size: 13px;
+}
+
+/* Estilos sección 6 */
+.seccion-6 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 50%;
+}
+
+.seccion-6 a {
+    color: rgb(0, 172, 237);
+}
+
+.sec6-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sec6-text p {
+    line-height: 2;
+    color: rgb(128, 128, 128);
+}
+
+.tit-text {
+    font-weight: 600;
+    color: rgb(93, 93, 93);
+}
+
+/* Estilos del Footer */
+footer {
+    display: flex;
+    min-height: 14vh;
+    align-items: start;
+    justify-content: space-between;
+    margin: 0% 10%;
+    padding: 20px 0px;
+    border-top: 1px solid rgb(175, 175, 175);
+}
+
+footer p {
+    font-weight: 500;
+    color: rgb(175, 175, 175);
+}
+
+.footer-img {
+    width: 18%;
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Media Queries */
+@media(max-width: 1279px) {
+    
 }
